@@ -49,6 +49,23 @@
       <a href="#servicii">Servicii</a> •
       <a href="#despre">Despre</a> •
       <a href="#contact">Contact</a>
+<div class="container">
+    <h2>Trimite-ne un mesaj</h2>
+    <form name="contact" method="POST" data-netlify="true">
+        <p>
+            <label>Nume: <input type="text" name="name" required /></label>
+        </p>
+        <p>
+            <label>Email: <input type="email" name="email" required /></label>
+        </p>
+        <p>
+            <label>Mesaj: <textarea name="message" required></textarea></label>
+        </p>
+        <p>
+            <button type="submit">Trimite</button>
+        </p>
+    </form>
+</div>
     </nav>
   </header>
 
@@ -106,3 +123,4 @@
   </script>
 </body>
 </html>
+
